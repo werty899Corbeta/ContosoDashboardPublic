@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Training-first: the feature works offline without required external or cloud services.
+- [ ] Security: authentication, role authorization, data ownership, and IDOR risks are addressed.
+- [ ] Testability: acceptance scenarios are measurable and independently testable.
+- [ ] Architecture: new infrastructure dependencies use interfaces and preserve layered responsibilities.
+- [ ] Compatibility: EF Core models, existing authentication claims, and role conventions remain consistent.
+- [ ] Clarity: configuration, file lifecycle, errors, and destructive operations are documented.
+- [ ] Complexity: any rejected simpler alternative or added cross-project structure is explicitly justified.
 
 ## Project Structure
 

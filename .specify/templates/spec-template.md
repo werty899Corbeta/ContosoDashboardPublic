@@ -113,3 +113,11 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### Constitutional Constraints *(mandatory for this repository)*
+
+- **CC-001**: The feature MUST work offline and MUST NOT require an external cloud service for its training implementation.
+- **CC-002**: The feature MUST enforce existing authentication and role rules and prevent unauthorized access to resources.
+- **CC-003**: Infrastructure dependencies, including file storage, MUST be abstracted through interfaces so implementations can change independently.
+- **CC-004**: Acceptance criteria MUST define measurable performance, reliability, or usability thresholds where the feature affects them.
+- **CC-005**: Destructive operations, data replacement, and file lifecycle changes MUST define confirmation, failure recovery, and audit behavior.
